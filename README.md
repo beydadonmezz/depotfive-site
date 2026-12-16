@@ -1,5 +1,6 @@
 # depotfive-site
 
+Public website for **Depot Five** (Turkish: **Beşinci Depo**; Google Play title "Depot Five: Until the Thaw"): home page, Privacy Policy, Terms of Use and Support, in English and Turkish. Plain static HTML plus one CSS file. No build step, no JavaScript, no cookies, no trackers, no external requests; each page sets a strict Content-Security-Policy.
 
 Live URL (once published): `https://beydadonmezz.github.io/depotfive-site/`
 
